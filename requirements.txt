@@ -1,0 +1,3 @@
+reportlab
+pypdf
+qdrant-client[fastembed]
