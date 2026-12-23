@@ -187,3 +187,17 @@ python -m tests.validate_search
 python -m tests.test_tools
 python -m tests.test_embeddings
 python tools\tool_definitions.py
+---
+
+## Updated Project Organization
+
+The project is organized as follows:
+
+```text
+data/
+ingestion/
+tools/
+tests/
+qdrant_data/
+README.md
+requirements.txt
