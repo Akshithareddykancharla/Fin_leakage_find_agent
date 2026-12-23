@@ -117,3 +117,63 @@ Run automated retrieval validation:
 - LLM-based reasoning and answer generation.
 - Agentic workflow orchestration.
 - Automated contract compliance reports.
+
+
+---
+
+## Week 2 - Tool Development
+
+### Objective
+
+Develop reusable Python tools for identifying financial
+leakage by comparing carrier invoices against contractual
+service rates stored in Qdrant.
+
+### Implemented Tools
+
+| Tool | Description |
+|---|---|
+| get_invoice | Retrieves invoice details by invoice ID |
+| search_contract | Searches contracts with carrier filtering |
+| calculate_expected_amount | Calculates expected charges using contract rates |
+| compare_invoice | Identifies overcharges and billing discrepancies |
+
+### New Files
+
+- generate_invoices.py - Generates synthetic test invoices
+- tools.py - Contains reusable Python functions
+- tool_definitions.py - Defines function-calling JSON schemas
+- test_tools.py - Validates the financial leakage tools
+- data/invoices.json - Contains four sample invoices
+
+### Execution
+
+```bash
+python generate_invoices.py
+python ingest_contracts.py
+python test_tools.py
+python tool_definitions.py
+```
+
+### Test Results
+
+| Invoice | Carrier | Expected | Actual | Leakage |
+|---|---|---:|---:|---:|
+| INV001 | Nimbus | $400 | $450 | $50 |
+| INV002 | Harborline | $800 | $800 | $0 |
+| INV003 | Quillon | $600 | $750 | $150 |
+| INV004 | Vertex | $1000 | $1000 | $0 |
+| Total | | $2800 | $3000 | $200 |
+
+- Total tools implemented: 4
+- Tests passed: 4/4
+- Total financial leakage detected: $200
+
+### Scope
+
+This implementation uses synthetic contracts and invoices
+for educational purposes. The current phase focuses on
+tool development and standalone testing.
+
+LLM integration and agent orchestration are intentionally
+excluded from this phase.
