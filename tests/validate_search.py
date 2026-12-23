@@ -1,4 +1,4 @@
-from search_contracts import search, client
+from tools.search_contracts import search, client
 
 
 test_cases = [

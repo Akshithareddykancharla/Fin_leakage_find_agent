@@ -17,7 +17,7 @@ def get_invoice(invoice_id: str):
 def search_contract(query: str, carrier: str):
     """Search contract sections for a specified carrier."""
 
-    from search_contracts import search
+    from .search_contracts import search
 
     results = search(query, carrier)
 

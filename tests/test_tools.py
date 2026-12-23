@@ -5,7 +5,7 @@ from tools import (
     calculate_expected_amount,
     compare_invoice
 )
-from search_contracts import client
+from tools.search_contracts import client
 
 total_leakage = 0
 passed = 0

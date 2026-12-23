@@ -177,3 +177,13 @@ tool development and standalone testing.
 
 LLM integration and agent orchestration are intentionally
 excluded from this phase.
+## Current Organized Project Commands
+
+```powershell
+python ingestion\generate_contracts.py
+python ingestion\ingest_contracts.py
+python tools\generate_invoices.py
+python -m tests.validate_search
+python -m tests.test_tools
+python -m tests.test_embeddings
+python tools\tool_definitions.py
